@@ -2,7 +2,7 @@ export const SITE_CONFIG = {
   name: "Mücahit Gürbüz",
   title: "Principal Engineer",
   description:
-    "Principal Engineer at Babbel Labs — the AI-first company under Babbel Group building cutting-edge language learning apps — based in Berlin. 10+ years of expertise in React, TypeScript, and modern web technologies, and founder of Aida Yazılım, an AI studio behind products like HitTheRoad, live on the App Store, Olifant, a family organizer, and Junto, a group card app. Passionate about AI transformation and enhancing team collaboration through knowledge-sharing.",
+    "Principal Engineer at Babbel Labs — the AI-first company under Babbel Group building cutting-edge language learning apps — based in Berlin. 10+ years of expertise in React, TypeScript, and modern web technologies, and founder of Aida Yazılım, an AI studio behind products like HitTheRoad, live on the App Store, Olifant, a family organizer, Giraf, a parenting app for ages 1 to 6, and Junto, a group card app. Passionate about AI transformation and enhancing team collaboration through knowledge-sharing.",
   url: "https://mucahitgurbuz.dev",
   email: "mucahitgurbuz@gmail.com",
   phone: "+49 176 8325 8742",
@@ -178,6 +178,27 @@ export const FEATURED_PROJECTS = [
     ],
   },
   {
+    name: "Giraf",
+    slug: "giraf",
+    tagline: "Know What to Do With Your Child Today",
+    description:
+      "For parents of kids aged 1 to 6. It knows each child and suggests what to play, teach, read or say right now, writes bedtime stories with your child as the hero, and keeps a journal of height, firsts and funny quotes. Live on the App Store and Google Play in 4 languages.",
+    technologies: ["SwiftUI", "Supabase", "Edge Functions", "Vertex AI"],
+    link: "https://giraf.family",
+    appStore:
+      "https://apps.apple.com/app/apple-store/id6835347916?pt=128534864&ct=mucahitgurbuz-dev&mt=8",
+    googlePlay:
+      "https://play.google.com/store/apps/details?id=com.mucahitgurbuz.giraf",
+    logo: "/giraf/logo.png",
+    kind: "Parenting app",
+    tint: "#1f4d3a",
+    screenshots: [
+      "/giraf/screen-today.png",
+      "/giraf/screen-story.png",
+      "/giraf/screen-journal.png",
+    ],
+  },
+  {
     name: "Junto",
     slug: "junto",
     tagline: "Many Voices. One Card.",
@@ -194,7 +215,7 @@ export const FEATURED_PROJECTS = [
     name: "Aida Yazılım",
     tagline: "AI Studio & Consultancy",
     description:
-      "My AI studio. It helps companies adopt AI, from strategy to shipped product: from PorlandAI, a RAG assistant serving 1000+ employees across 36 departments, to consumer apps like HitTheRoad, Olifant and Junto.",
+      "My AI studio. It helps companies adopt AI, from strategy to shipped product: from PorlandAI, a RAG assistant serving 1000+ employees across 36 departments, to consumer apps like HitTheRoad, Olifant, Giraf and Junto.",
     technologies: ["Next.js", "TypeScript", "RAG", "OpenAI", "Vercel"],
     link: "https://aidayazilim.com",
     monogram: "a",

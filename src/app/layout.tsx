@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s | Mücahit Gürbüz",
   },
   description:
-    "Principal Engineer at Babbel Labs in Berlin and founder of Aida Yazılım, the AI studio behind HitTheRoad, Olifant and Junto.",
+    "Principal Engineer at Babbel Labs in Berlin and founder of Aida Yazılım, the AI studio behind HitTheRoad, Olifant, Giraf and Junto.",
   keywords: [
     "Principal Engineer",
     "Software Engineer",

@@ -6,7 +6,7 @@ const SHARE_IMAGE = {
   width: 1200,
   height: 630,
   type: "image/png",
-  alt: "Mücahit Gürbüz, principal engineer at Babbel Labs in Berlin, builds HitTheRoad, Olifant and Junto",
+  alt: "Mücahit Gürbüz, principal engineer at Babbel Labs in Berlin, builds HitTheRoad, Olifant, Giraf and Junto",
 };
 
 export function pageMetadata({ path, title, description }: { path: string; title: string; description: string }): Metadata {
