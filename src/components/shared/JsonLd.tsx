@@ -29,6 +29,9 @@ export function PersonJsonLd() {
       "https://olifant.family",
       "https://apps.apple.com/us/app/olifant-family-organizer/id6819277133",
       "https://play.google.com/store/apps/details?id=com.mucahitgurbuz.olifant",
+      "https://giraf.family",
+      "https://apps.apple.com/us/app/giraf-parenting-for-ages-1-6/id6835347916",
+      "https://play.google.com/store/apps/details?id=com.mucahitgurbuz.giraf",
       "https://junto.cards",
     ],
     worksFor: [
