@@ -34,8 +34,8 @@ const SECTIONS: { title: string; body: ReactNode }[] = [
     title: "What it uses",
     body: (
       <p>
-        The tool uses YouTube API Services. It reads the channel&apos;s name, handle and status, and
-        the status of the videos it uploads. It sends video files, titles, descriptions, tags and
+        The tool uses YouTube API Services. It reads the channel&apos;s name and handle, and the
+        status of the videos it uploads. It sends video files, titles, descriptions, tags and
         thumbnails to YouTube, and changes a video from private to public.
       </p>
     ),
@@ -44,7 +44,7 @@ const SECTIONS: { title: string; body: ReactNode }[] = [
     title: "Where data is kept",
     body: (
       <p>
-        The Google access token is stored on the owner&apos;s own computer or in a private cloud
+        The Google sign-in token (a refresh token) is stored on the owner&apos;s own computer or in a private cloud
         environment only the owner controls. There is no user database, no analytics and no
         advertising. This tool sets no cookies.
       </p>
@@ -54,9 +54,10 @@ const SECTIONS: { title: string; body: ReactNode }[] = [
     title: "Who sees it",
     body: (
       <p>
-        Data from Google is never sold or used for advertising. The owner operates the tool with the help of an AI assistant, Claude by Anthropic, which can see the
-        channel details and video status described above while it does an upload. Nobody else
-        receives the data.
+        Data from Google is never sold or used for advertising. Claude, an AI assistant by
+        Anthropic, runs the tool for the owner. While it does an upload it works with the stored
+        sign-in, the video files, and the channel details and video status described above. Nobody
+        else receives the data.
       </p>
     ),
   },
@@ -81,7 +82,7 @@ const SECTIONS: { title: string; body: ReactNode }[] = [
       <p>
         Access can be removed at any time in the{" "}
         <External href="https://myaccount.google.com/connections">Google account settings</External>.
-        The stored token stops working at once and is then deleted. To ask about data or have it
+        The stored token stops working, and the owner deletes it within 7 days. To ask about data or have it
         deleted, write to{" "}
         <a href={`mailto:${SITE_CONFIG.email}`} className="link">
           {SITE_CONFIG.email}
