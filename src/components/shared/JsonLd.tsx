@@ -7,7 +7,7 @@ export function PersonJsonLd() {
     "@type": "Person",
     name: SITE_CONFIG.name,
     url: SITE_CONFIG.url,
-    image: SITE_CONFIG.avatar,
+    image: `${SITE_CONFIG.url}${SITE_CONFIG.avatar}`,
     email: SITE_CONFIG.email,
     telephone: SITE_CONFIG.phone,
     jobTitle: SITE_CONFIG.title,
@@ -108,7 +108,7 @@ export function ProfilePageJsonLd() {
       name: SITE_CONFIG.name,
       alternateName: "Mucahit Gurbuz",
       identifier: "mucahitgurbuz",
-      image: SITE_CONFIG.avatar,
+      image: `${SITE_CONFIG.url}${SITE_CONFIG.avatar}`,
       description: SITE_CONFIG.description,
     },
   };

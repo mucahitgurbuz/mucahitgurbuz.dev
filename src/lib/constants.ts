@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   email: "mucahitgurbuz@gmail.com",
   phone: "+49 176 8325 8742",
   location: "Berlin, Germany",
-  avatar: "https://avatars.githubusercontent.com/u/22075688?v=4",
+  avatar: "/mucahit.jpg",
   cutout: "/mucahit-cutout.png",
 };
 

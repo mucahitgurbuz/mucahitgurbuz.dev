@@ -8,11 +8,11 @@ Personal website of Mücahit Gürbüz - Principal Engineer
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS v4 + shadcn/ui
 - **Animations**: Framer Motion
-- **Deployment**: Vercel
+- **Deployment**: Firebase Hosting, as static files (`firebase.json`, `cloudbuild.yaml`)
 
 ## Features
 
-- Server-side rendering (SSR) for optimal SEO
+- Prerendered pages for optimal SEO
 - Interactive particle background with mouse tracking
 - Terminal-style command interface with Easter eggs
 - Konami code Easter egg (↑ ↑ ↓ ↓ ← → ← → B A)
@@ -34,7 +34,7 @@ pnpm dev
 # Build for production
 pnpm build
 
-# Start production server
+# Serve the build with its hosting rules
 pnpm start
 ```
 
