@@ -1,0 +1,37 @@
+{
+  "hosting": {
+    "public": "out",
+    "ignore": [],
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "redirects": [
+      { "source": "/share/:token", "destination": "https://gethittheroad.com/share/:token", "type": 301 }
+    ],
+    "headers": [
+      {
+        "regex": "^/.*$",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" },
+          { "key": "Strict-Transport-Security", "value": "max-age=63072000" },
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        ]
+      },
+      {
+        "regex": "^/_next/static/.*$",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      },
+      {
+        "regex": "^/_img/.*$",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+      },
+      {
+        "regex": "^/\\.well-known/(?:apple-app-site-association|assetlinks\\.json)$",
+        "headers": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Cache-Control", "value": "public, max-age=3600" }
+        ]
+      }
+    ]
+  }
+}

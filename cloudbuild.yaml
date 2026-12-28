@@ -1,0 +1,18 @@
+# Builds the site and publishes it to Firebase Hosting when main changes.
+# The trigger sets _PROJECT to the hosting project and _WEB3FORMS_ACCESS_KEY to the contact form's public key.
+steps:
+  - name: node:24
+    entrypoint: bash
+    env:
+      - NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY=$_WEB3FORMS_ACCESS_KEY
+    args:
+      - -c
+      - |
+        set -euo pipefail
+        test -n "$$NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY"
+        corepack enable
+        pnpm install --frozen-lockfile
+        pnpm build
+        pnpm dlx firebase-tools@16.0.1 deploy --only hosting --project "$_PROJECT" --non-interactive
+options:
+  logging: CLOUD_LOGGING_ONLY
